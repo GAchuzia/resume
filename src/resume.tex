@@ -21,10 +21,7 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern} % symbol fallbacks; load before setting default sans
-% TeX Gyre Heros: clean neo-grotesque sans (Helvetica class), strong for resumes
-\usepackage{tgheros}
-\renewcommand{\familydefault}{\sfdefault}
+\usepackage{lmodern}
 
 \pagestyle{fancy}
 \fancyhf{} % clear all header and footer fields
@@ -50,8 +47,8 @@
 
 % Sections formatting
 \titleformat{\section}{
-  \vspace{-4pt}\raggedright\large
-}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+  \vspace{0pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-4pt}]
 
 % Ensure that generate pdf is machine readable/ATS parsable
 \ifdefined\pdfgentounicode

@@ -5,34 +5,34 @@
 ## Education
 
 ### Carleton University
-*Bachelor of Engineering, Computer Systems Engineering* · Ottawa, ON · September 2021 – April 2026
+*Bachelor of Engineering, Computer Systems Engineering* · Ottawa, ON · Sep 2021 – Apr 2026
 
 - Bronze Medal, 2024 Canadian Engineering Competition, National Programming Category
 
 ## Experience
 
 ### Shopify
-*Software Engineering Intern, Card Payment Methods* · Ottawa, ON · September 2026 – Present
+*Software Engineering Intern, Card Payment Methods* · Ottawa, ON · Sep 2026 – Present
 
 - Led the Google Pay launch for Shopify Payments in France, rolling it out to 100,000+ merchants in 3 weeks with a Ruby on Rails job that enabled each account through Stripe and emailed the merchant
 - Fixed PayPal checkouts that failed after PayPal had already charged the buyer, by saving the order ID that retries need to finish the payment
 - Resolved a race between duplicate Stripe redirect requests that showed buyers an error instead of sending them back to checkout
 
 ### Lumentum
-*System Software & Design Verification Intern* · Ottawa, ON · January 2025 – August 2025
+*System Software & Design Verification Intern* · Ottawa, ON · Jan 2025 – Aug 2025
 
 - Built a TypeScript end-to-end test suite with Selenium, Tauri and GitHub Actions, cutting regression testing from several hours to under 30 minutes per release
 - Built a Python CLI that parses device logs into PPTX and PDF verification reports, replacing manual report work for 12 engineers on 3 teams
 - Automated firmware upgrades and connectivity checks for 5+ networked devices with Bash and gNOI/gNOIC, saving 3–5 engineer-hours per week
 
 ### Maintenance Drone Co.
-*Software Engineering Intern* · Ottawa, ON · May 2024 – December 2024
+*Software Engineering Intern* · Ottawa, ON · May 2024 – Dec 2024
 
 - Cut point-cloud processing time by 15–20% with NumPy downsampling and noise filtering for drone surveys
 - Built a Python route planner with Shapely and Matplotlib that generates waypoint missions from KML/XML files, replacing 3+ hours of manual route mapping per survey
 
 ### Roof Maintenance Solutions
-*Software Engineering Intern* · Ottawa, ON · May 2022 – December 2023
+*Software Engineering Intern* · Ottawa, ON · May 2022 – Dec 2023
 
 - Automated XML annotation transfers across 100+ survey files (1+ GB) in Python, cutting batch report generation from 10 minutes to under 1 minute
 - Wrote regex validation to fix survey XML errors before submission, preventing costly re-inspections

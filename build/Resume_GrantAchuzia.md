@@ -12,11 +12,11 @@
 ## Experience
 
 ### Shopify
-*Software Engineering Intern, Card Payment Methods* · Ottawa, ON · Sep 2026 – Present
+*Software Engineering Intern, Card Payment Methods* · Ottawa, ON · Sep 2026 – Dec 2026
 
-- Led the Google Pay launch for Shopify Payments in France, rolling it out to 100,000+ merchants in 3 weeks with a Ruby on Rails job that enabled each account through Stripe and emailed the merchant
-- Fixed PayPal checkouts that failed after PayPal had already charged the buyer, by saving the order ID that retries need to finish the payment
-- Resolved a race between duplicate Stripe redirect requests that showed buyers an error instead of sending them back to checkout
+- Launched Google Pay in France by automating merchant activation through Stripe in Ruby on Rails, reaching 100,000+ merchants in 3 weeks and enabling over $700K in payment volume since launch
+- Built a write-only credential field across Shopify's GraphQL API and React admin, letting merchants update their payment settings without fetching or re-entering a saved API key
+- Reworked PayPal order confirmation so Shopify could finish creating an order after the buyer had already paid, without submitting a second charge
 
 ### Lumentum
 *System Software & Design Verification Intern* · Ottawa, ON · Jan 2025 – Aug 2025

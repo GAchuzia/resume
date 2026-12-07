@@ -36,6 +36,8 @@ git push origin v5.3.1
 
 Pushing a `vX.Y.Z` tag triggers **Auto Release Resume** (`.github/workflows/auto_release.yml`). It builds the tagged source and creates a [GitHub Release](https://github.com/GAchuzia/resume/releases) with the PDF attached.
 
+When the release succeeds, **Copy Resume to Portfolio** (`.github/workflows/copy_to_portfolio.yml`) copies its PDF to [the portfolio](https://github.com/GAchuzia/portfolio) as `assets/Resume_GrantAchuzia.pdf`, so gachuzia.com links to the new resume. It pushes with the `PORTFOLIO_DEPLOY_KEY` secret, a deploy key that can write only to the portfolio. You can also run it by hand from the Actions tab.
+
 The tag always points to the current commit. You can also release an approved feature branch by checking it out before tagging; this does not merge it into `main` or update the PDF/preview on `main`. The release workflow builds the PDF directly from that branch's tagged source.
 
 Check both workflows in GitHub Actions. If a release fails, inspect the failed run before creating another tag; do not move or reuse published version tags.

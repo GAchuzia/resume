@@ -1,0 +1,42 @@
+name: Copy Resume to Portfolio
+
+on:
+  workflow_run:
+    workflows: ["Auto Release Resume"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  copy:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      # The deploy key can write to GAchuzia/portfolio and nothing else.
+      - name: Check out the portfolio
+        uses: actions/checkout@v4
+        with:
+          repository: GAchuzia/portfolio
+          ssh-key: ${{ secrets.PORTFOLIO_DEPLOY_KEY }}
+
+      - name: Download the latest resume release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq .tagName)
+          gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern Resume_GrantAchuzia.pdf \
+            --output assets/Resume_GrantAchuzia.pdf --clobber
+          echo "TAG=$tag" >> "$GITHUB_ENV"
+
+      - name: Commit and push if the PDF changed
+        run: |
+          git add assets/Resume_GrantAchuzia.pdf
+          if git diff --staged --quiet; then
+            echo "The portfolio already has the $TAG resume."
+            exit 0
+          fi
+          git -c user.name="Grant Achuzia" -c user.email="grant.achuzia@gmail.com" \
+            commit -m "Update resume to $TAG"
+          git push

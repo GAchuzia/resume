@@ -52,6 +52,6 @@
 
 ## Skills
 
-- **Languages:** Ruby, Python, TypeScript/JavaScript, SQL, Bash
+- **Languages:** Python, TypeScript/JavaScript, Ruby, SQL, Bash
 - **Frameworks & Libraries:** Ruby on Rails, React, React Native, Flask, PyTorch, NumPy
 - **Tooling & Infrastructure:** Git, GitHub Actions, Docker, Linux, BigQuery, Selenium

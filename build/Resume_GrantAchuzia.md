@@ -14,22 +14,22 @@
 ### Shopify
 *Software Engineering Intern, Card Payment Methods* · Ottawa, ON · Sep 2026 – Dec 2026
 
-- Launched Google Pay in France by automating merchant activation through Stripe in Ruby on Rails, reaching 100,000+ merchants in 3 weeks and enabling over $700K in payment volume since launch
-- Built a write-only credential field across Shopify's GraphQL API and React admin, letting merchants update their payment settings without fetching or re-entering a saved API key
-- Reworked PayPal order confirmation so Shopify could finish creating an order after the buyer had already paid, without submitting a second charge
+- Automated Google Pay activation for 118K French merchants through Stripe in Ruby on Rails, turning it on or offering an opt-in based on each merchant's settings, resulting in $730K in payments
+- Set up the holdout group that measures an ML payment-routing model's lift in authorization rate: added a holdout field to routing events and fixed a 94:6 Stripe:PayPal split in the holdout that should have been 85:15
+- Built a write-only credential field across Shopify's GraphQL API and React admin, so merchants can update their payment settings and keep a saved API key without re-entering it
 
 ### Lumentum
 *System Software & Design Verification Intern* · Ottawa, ON · Jan 2025 – Aug 2025
 
-- Built a TypeScript end-to-end test suite with Selenium, Tauri and GitHub Actions, cutting regression testing from several hours to under 30 minutes per release
-- Built a Python CLI that parses device logs into PPTX and PDF verification reports, replacing manual report work for 12 engineers on 3 teams
+- Replaced manual verification reports for 12 engineers on 3 teams with a Python CLI that turns device logs into PPTX and PDF reports
 - Automated firmware upgrades and connectivity checks for 5+ networked devices with Bash and gNOI/gNOIC, saving 3–5 engineer-hours per week
+- Built a TypeScript end-to-end test suite with Selenium and Tauri that runs in GitHub Actions CI, cutting regression testing from several hours to under 30 minutes per release
 
 ### Maintenance Drone Co.
 *Software Engineering Intern* · Ottawa, ON · May 2024 – Dec 2024
 
-- Cut point-cloud processing time by 15–20% with NumPy downsampling and noise filtering for drone surveys
 - Built a Python route planner with Shapely and Matplotlib that generates waypoint missions from KML/XML files, replacing 3+ hours of manual route mapping per survey
+- Cut point-cloud processing time by 15–20% with NumPy downsampling and noise filtering for drone surveys
 
 ### Roof Maintenance Solutions
 *Software Engineering Intern* · Ottawa, ON · May 2022 – Dec 2023

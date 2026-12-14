@@ -14,7 +14,7 @@
 ### Shopify
 *Software Engineering Intern, Card Payment Methods* · Ottawa, ON · Sep 2026 – Dec 2026
 
-- Automated Google Pay activation for 118K French merchants through Stripe in Ruby on Rails, turning it on or offering an opt-in based on each merchant's settings, resulting in $730K in payments during rollout
+- Automated Google Pay activation for 118K French merchants through Stripe in Ruby on Rails, turning it on or offering an opt-in based on each merchant's settings, resulting in $720K in payments during rollout
 - Set up the holdout group that measures an ML payment-routing model's lift in authorization rate: added a holdout field to routing events and fixed a 94:6 Stripe:PayPal split in the holdout that should have been 85:15
 - Built a write-only credential field across Shopify's GraphQL API and React admin, so merchants can update their payment settings and keep a saved API key without re-entering it
 

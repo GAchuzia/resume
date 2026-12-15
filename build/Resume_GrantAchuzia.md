@@ -8,22 +8,24 @@
 *Bachelor of Engineering, Computer Systems Engineering* · Ottawa, ON · Sep 2021 – Apr 2026
 
 - Bronze Medal, 2024 Canadian Engineering Competition, National Programming Category
+- Relevant Coursework: Computer Systems Architecture, Operating Systems, Real-Time Concurrent Systems
 
 ## Experience
 
 ### Shopify
 *Software Engineering Intern, Card Payment Methods* · Ottawa, ON · Sep 2026 – Dec 2026
 
-- Automated Google Pay activation for 118K French merchants through Stripe in Ruby on Rails, turning it on or offering an opt-in based on each merchant's settings, resulting in $720K in payments during rollout
-- Set up the holdout group that measures an ML payment-routing model's lift in authorization rate: added a holdout field to routing events and fixed a 94:6 Stripe:PayPal split in the holdout that should have been 85:15
-- Built a write-only credential field across Shopify's GraphQL API and React admin, so merchants can update their payment settings and keep a saved API key without re-entering it
+- Automated Google Pay activation and opt-in availability for 118K French merchants through Stripe using Ruby on Rails, with $720K processed during rollout
+- Diagnosed premature activation using a 16-panel rollout dashboard, corrected rollout logic and monitored a backfill of 14,589 records before expanding the rollout
+- Implemented a write-only payment credential across GraphQL and React, preventing the API from returning saved keys while preserving them when merchants leave the field blank
 
 ### Lumentum
 *System Software & Design Verification Intern* · Ottawa, ON · Jan 2025 – Aug 2025
 
-- Replaced manual verification reports for 12 engineers on 3 teams with a Python CLI that turns device logs into PPTX and PDF reports
-- Automated firmware upgrades and connectivity checks for 5+ networked devices with Bash and gNOI/gNOIC, saving 3–5 engineer-hours per week
-- Built a TypeScript end-to-end test suite with Selenium and Tauri that runs in GitHub Actions CI, cutting regression testing from several hours to under 30 minutes per release
+- Wrote test plans and selected workflow coverage for an optical circuit switch, investigating failures through device logs, alarms and network traces
+- Built a TypeScript end-to-end regression suite for the switch with Selenium and Tauri in GitHub Actions CI, cutting testing from several hours to under 30 minutes per release
+- Assisted with lab device setup and automated firmware upgrades and connectivity checks for 5+ devices using Bash and gNOI/gNOIC, saving 3–5 engineer-hours per week
+- Built a Python CLI that turns device logs into PPTX and PDF verification reports for 12 engineers across 3 teams
 
 ### Maintenance Drone Co.
 *Software Engineering Intern* · Ottawa, ON · May 2024 – Dec 2024
@@ -34,24 +36,22 @@
 ### Roof Maintenance Solutions
 *Software Engineering Intern* · Ottawa, ON · May 2022 – Dec 2023
 
-- Automated XML annotation transfers across 100+ survey files (1+ GB) in Python, cutting batch report generation from 10 minutes to under 1 minute
-- Wrote regex validation to fix survey XML errors before submission, preventing costly re-inspections
+- Automated XML annotation transfers and validation across 100+ survey files (1+ GB) using Python, cutting batch report generation from 10 minutes to under 1 minute
 
 ## Projects
-
-### [CU-Bytes](https://github.com/GAchuzia/cu-bytes)
-*Engineering Capstone | PyTorch, Flask, React Native/Expo, SQLite, Azure*
-
-- Trained a ResNet50 classifier in PyTorch on multiple public food datasets with transfer learning and data augmentation, reaching 87% accuracy across 176 food categories
-- Built a food tracking app for Carleton students with a React Native web and mobile frontend and a Flask API on Azure, used by 100+ students
 
 ### [Ruby (ZJIT)](https://github.com/ruby/ruby/pulls?q=is%3Apr+author%3AGAchuzia)
 *Open Source | Rust, Ruby*
 
-- Merged 2 type fixes into ZJIT, Ruby's new JIT compiler, so it skips redundant type checks after `Regexp#to_s` and `Kernel#hash`
+- Contributed 2 merged compiler type fixes that eliminate redundant checks after `Regexp#to_s` and `Kernel#hash`
+
+### [CU-Bytes](https://github.com/GAchuzia/cu-bytes)
+*Engineering Capstone | Python, Flask, React Native/Expo, SQLite, Azure*
+
+- Built a food tracking app with a Flask API on Azure and a React Native web and mobile frontend, used by 100+ Carleton students
 
 ## Skills
 
-- **Languages:** Python, TypeScript/JavaScript, Ruby, SQL, Bash
-- **Frameworks & Libraries:** Ruby on Rails, React, React Native, Flask, PyTorch, NumPy
-- **Tooling & Infrastructure:** Git, GitHub Actions, Docker, Linux, BigQuery, Selenium
+- **Languages:** Python, Bash, Rust, TypeScript/JavaScript, Ruby, SQL
+- **Testing & Systems:** Linux, Selenium, Tauri, gNOI/gNOIC, GitHub Actions CI/CD
+- **Development Tools:** Git, Docker, Azure, Flask, Ruby on Rails, React, NumPy
